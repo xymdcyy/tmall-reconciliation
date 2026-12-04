@@ -6,8 +6,8 @@ from openpyxl import Workbook
 from openpyxl import load_workbook
 from openpyxl.styles import Font, Alignment, PatternFill, Border, Side
 
-INPUT_DIR = Path(r"d:\代码\天猫优品核对\input")
-OUTPUT_DIR = Path(r"d:\代码\天猫优品核对\output")
+INPUT_DIR = Path(r"/Users/yimingxu/Dev/archive/代码仓库/天猫优品核对/input")
+OUTPUT_DIR = Path(r"/Users/yimingxu/Dev/archive/代码仓库/天猫优品核对/output")
 #配置结算单的地址
 SETTLEMENT_FILE = "需开票结算单-智屏-寄售(菜鸟仓+商家仓).xlsx"
 SETTLEMENT_SHEET = "寄售"
